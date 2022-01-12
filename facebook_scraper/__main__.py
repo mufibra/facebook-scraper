@@ -10,6 +10,8 @@ import csv
 from . import enable_logging, write_posts_to_csv, get_profile
 
 
+import utils.transport
+import utils.session
 def run():
     """facebook-scraper entry point when used as a script"""
     parser = argparse.ArgumentParser(
